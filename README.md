@@ -2,7 +2,7 @@
 
 一个部署在 Cloudflare Pages 上的只读、仅拉取（pull-only）Docker Hub 镜像代理。项目无广告、无统计脚本、无外链推广，只使用 Cloudflare Pages Advanced Mode 的单个 `_worker.js` 文件，无需构建步骤。
 
-当前部署地址：<https://dockerhub-mirror-6m5.pages.dev>
+当前部署地址：<https://docker.shiran.icu>（备用：<https://dockerhub-mirror-6m5.pages.dev>）
 
 ## 功能
 
